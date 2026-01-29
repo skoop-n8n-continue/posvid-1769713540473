@@ -1,0 +1,13 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="ripple1">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <circle cx="400" cy="300" r="60" fill="none" stroke="url(#ripple1)" stroke-width="2" opacity="0.3"/>
+  <circle cx="1200" cy="700" r="80" fill="none" stroke="url(#ripple1)" stroke-width="2" opacity="0.25"/>
+  <circle cx="800" cy="500" r="50" fill="none" stroke="url(#ripple1)" stroke-width="2" opacity="0.2"/>
+  <circle cx="1500" cy="400" r="70" fill="none" stroke="url(#ripple1)" stroke-width="2" opacity="0.28"/>
+</svg>

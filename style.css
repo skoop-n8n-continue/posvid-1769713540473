@@ -1,0 +1,233 @@
+/* ========================================
+   RESET & BASE
+   ======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Montserrat', sans-serif;
+  background: #2a3a2e;
+}
+
+/* ========================================
+   SCENE
+   ======================================== */
+#scene {
+  width: 1920px;
+  height: 1080px;
+  position: relative;
+  background: #2a3a2e;
+  overflow: hidden;
+}
+
+/* ========================================
+   BACKGROUND
+   ======================================== */
+#background {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, 
+    #2a3a2e 0%, 
+    #3d4f41 25%, 
+    #4a5d4e 50%, 
+    #d4c5a0 75%, 
+    #e8dcc0 100%);
+  background-size: 200% 200%;
+  z-index: 0;
+  filter: blur(1px);
+}
+
+#background::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 40%, rgba(212, 197, 160, 0.15) 0%, transparent 60%),
+              radial-gradient(ellipse at 70% 60%, rgba(122, 155, 118, 0.12) 0%, transparent 50%);
+  z-index: 1;
+}
+
+#background::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: 
+    linear-gradient(0deg, rgba(42, 58, 46, 0.6) 0%, transparent 20%),
+    linear-gradient(180deg, rgba(42, 58, 46, 0.4) 0%, transparent 15%);
+  z-index: 2;
+}
+
+/* ========================================
+   WATER RIPPLES
+   ======================================== */
+#water-ripples {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.ripple-layer {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ========================================
+   PRODUCTS CONTAINER
+   ======================================== */
+#products-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 120px;
+}
+
+.product {
+  position: absolute;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 24px;
+  padding: 24px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.15),
+    0 2px 8px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.product-image {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.15));
+}
+
+.product-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #f5f0e8;
+  text-align: center;
+  margin: 8px 0;
+  line-height: 1.3;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  letter-spacing: 0.5px;
+}
+
+.product-price {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: #d4a574;
+  text-align: center;
+  margin: 4px 0;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  letter-spacing: 1px;
+}
+
+.product-meta {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  color: rgba(245, 240, 232, 0.75);
+  text-align: center;
+  margin-top: 8px;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+}
+
+/* ========================================
+   LEAF OVERLAY (FOREGROUND)
+   ======================================== */
+#leaf-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.leaf-layer {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ========================================
+   AMBIENT PARTICLES
+   ======================================== */
+#particles-container {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: radial-gradient(circle, rgba(212, 197, 160, 0.6) 0%, rgba(212, 197, 160, 0) 70%);
+  border-radius: 50%;
+  filter: blur(1px);
+}
+
+/* ========================================
+   RESPONSIVE PRODUCT LAYOUTS
+   ======================================== */
+.products-grid-1 .product {
+  width: 380px;
+}
+
+.products-grid-1 .product-image {
+  height: 340px;
+}
+
+.products-grid-2 .product,
+.products-grid-3 .product {
+  width: 320px;
+}
+
+.products-grid-2 .product-image,
+.products-grid-3 .product-image {
+  height: 280px;
+}
+
+.products-grid-many .product {
+  width: 240px;
+  padding: 20px 16px;
+}
+
+.products-grid-many .product-image {
+  height: 200px;
+}
+
+.products-grid-many .product-name {
+  font-size: 19px;
+}
+
+.products-grid-many .product-price {
+  font-size: 24px;
+}
+
+.products-grid-many .product-meta {
+  font-size: 12px;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zen Garden Dispensary Menu</title>
+  
+  <!-- GSAP Core + Plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Scene Container -->
+  <div id="scene">
+    <!-- Background Layer -->
+    <div id="background"></div>
+    
+    <!-- Water Ripples Effect -->
+    <div id="water-ripples">
+      <img src="assets/water-ripples.svg" alt="" class="ripple-layer">
+    </div>
+    
+    <!-- Products Container (dynamically populated) -->
+    <div id="products-container"></div>
+    
+    <!-- Foreground Leaf Overlay -->
+    <div id="leaf-overlay">
+      <img src="assets/leaf-overlay.svg" alt="" class="leaf-layer">
+    </div>
+    
+    <!-- Ambient Particles -->
+    <div id="particles-container"></div>
+  </div>
+  
+  <!-- Animation Script -->
+  <script src="animation.js"></script>
+</body>
+</html>

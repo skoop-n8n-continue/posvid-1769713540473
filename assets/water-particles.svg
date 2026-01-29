@@ -1,0 +1,28 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="waterParticle1">
+      <stop offset="0%" style="stop-color:#d4c5a0;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#d4c5a0;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="waterParticle2">
+      <stop offset="0%" style="stop-color:#7A9B76;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#7A9B76;stop-opacity:0" />
+    </radialGradient>
+    <filter id="waterBlur">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.5" />
+    </filter>
+  </defs>
+  
+  <!-- Floating water particles -->
+  <circle cx="300" cy="800" r="3" fill="url(#waterParticle1)" filter="url(#waterBlur)" opacity="0.6"/>
+  <circle cx="600" cy="900" r="2.5" fill="url(#waterParticle2)" filter="url(#waterBlur)" opacity="0.5"/>
+  <circle cx="950" cy="850" r="3.5" fill="url(#waterParticle1)" filter="url(#waterBlur)" opacity="0.7"/>
+  <circle cx="1300" cy="920" r="2" fill="url(#waterParticle2)" filter="url(#waterBlur)" opacity="0.5"/>
+  <circle cx="1650" cy="880" r="3" fill="url(#waterParticle1)" filter="url(#waterBlur)" opacity="0.6"/>
+  
+  <!-- Additional scattered particles -->
+  <circle cx="450" cy="700" r="2" fill="url(#waterParticle2)" filter="url(#waterBlur)" opacity="0.4"/>
+  <circle cx="850" cy="750" r="2.5" fill="url(#waterParticle1)" filter="url(#waterBlur)" opacity="0.55"/>
+  <circle cx="1150" cy="820" r="2" fill="url(#waterParticle2)" filter="url(#waterBlur)" opacity="0.45"/>
+  <circle cx="1500" cy="780" r="3" fill="url(#waterParticle1)" filter="url(#waterBlur)" opacity="0.6"/>
+</svg>
